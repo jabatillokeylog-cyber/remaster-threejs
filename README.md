@@ -2,6 +2,8 @@
 
 Skill de remasterización de juegos Three.js: mejora al máximo **imagen y audio** de un juego 3D ya existente, sin tocar lógica, físicas, colisiones, controles ni puntuación.
 
+Repositorio público: <https://github.com/jabatillokeylog-cyber/remaster-threejs>
+
 ## Estructura
 
 ```text
